@@ -569,7 +569,7 @@
   },
   "pipeline_config": {
     "video": {
-      "video_dir": "data/videos",
+      "video_dir": "./data/videos",
       "extensions": [
         ".mov",
         ".mp4",
