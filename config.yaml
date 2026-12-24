@@ -10,7 +10,7 @@
 # -- Video Input (Round 2) ----------------------------------------------------
 video:
   # Directory containing .MOV files (overridden by --video-dir CLI flag)
-  video_dir: "C:\\Users\\anuti\\Downloads\\OneDrive_2026-09-26\\2nd round"
+  video_dir: "./data/videos"
   extensions: [".mov", ".mp4", ".avi", ".mkv", ".m4v"]
   # Extract one frame every N seconds. At 2.0s: ~28 frames per video (~113 total).
   frame_interval_seconds: 2.0
