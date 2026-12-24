@@ -58,3 +58,14 @@ outputs_round2/**/depth/*.npy
 venv/
 .venv/
 env/
+
+# Credentials and machine-local input data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+data/videos/
